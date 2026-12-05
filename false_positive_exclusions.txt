@@ -1,17 +1,15 @@
-APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BoardGameGeek
 Chatujme.cz
 Codolio
-DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
 Hashnode
+Houzz
 Hubski
 Instapaper
 Linktree
@@ -19,6 +17,7 @@ Minecraft
 ObservableHQ
 Odysee
 PCGamer
+Pychess
 Rarible
 Realmeye
 Reddit
@@ -27,7 +26,6 @@ RocketTube
 Scribd
 Shelf
 SlideShare
-Splice
 Spotify
 Trakt
 TryHackMe
@@ -38,7 +36,6 @@ YandexMusic
 authorSTREAM
 dailykos
 fixya
-hunting
 igromania
 interpals
 mercadolivre
