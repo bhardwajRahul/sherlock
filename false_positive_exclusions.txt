@@ -16,8 +16,8 @@ Hubski
 Instapaper
 Linktree
 Memrise
+Minecraft
 ObservableHQ
-Odysee
 PCGamer
 Rarible
 Realmeye
@@ -33,6 +33,7 @@ TryHackMe
 Velomania
 Vero
 Wikipedia
+Wordnik
 YandexMusic
 authorSTREAM
 dailykos
@@ -44,4 +45,5 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
+threads
 xHamster
