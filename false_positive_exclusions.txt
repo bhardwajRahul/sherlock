@@ -4,6 +4,7 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Audiojungle
 Championat
 Chatujme.cz
 Codolio
@@ -16,8 +17,9 @@ Hubski
 Instapaper
 Linktree
 Memrise
-Minecraft
 ObservableHQ
+Odysee
+Outgress
 PCGamer
 Rarible
 Realmeye
@@ -33,7 +35,6 @@ TryHackMe
 Velomania
 Vero
 Wikipedia
-Wordnik
 YandexMusic
 authorSTREAM
 dailykos
@@ -45,5 +46,4 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
-threads
 xHamster
